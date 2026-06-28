@@ -1,0 +1,8 @@
+:root {
+  --repo-color-brand: #2454d6;
+  --repo-color-danger: #d92d20;
+  --repo-color-surface: #ffffff;
+  --repo-color-text: #1d2433;
+  --repo-color-border: #cfd5e1;
+  --repo-radius-sm: 6px;
+}

@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./apps/docs" },
+    { "path": "./apps/playground" },
+    { "path": "./packages/ui" }
+  ]
+}

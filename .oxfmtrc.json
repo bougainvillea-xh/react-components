@@ -1,0 +1,34 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": false,
+  "jsxSingleQuote": false,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "insertFinalNewline": true,
+  "proseWrap": "preserve",
+  "sortImports": {
+    "internalPattern": ["@repo/"],
+    "groups": ["type", "builtin", "external", "internal", ["parent", "sibling", "index"], "style"],
+    "newlinesBetween": true,
+    "sortSideEffects": false
+  },
+  "sortPackageJson": {
+    "sortScripts": false
+  },
+  "ignorePatterns": [
+    "node_modules/**",
+    ".turbo/**",
+    ".dumi/**",
+    "dist/**",
+    "coverage/**",
+    "apps/*/dist/**",
+    "packages/*/dist/**"
+  ]
+}
